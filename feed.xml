@@ -8,6 +8,13 @@
     <language>en</language>
     <lastBuildDate>Mon, 23 Nov 2026 07:07:23 +0000</lastBuildDate>
     <item>
+      <title>Field report: 24828 real pull requests scanned, 9.3% flagged, 46 of our own mistakes fixed in public</title>
+      <link>https://magsolutionsai.com/blog/field-report-2026-11-23.html</link>
+      <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-11-23.html</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+      <description>24828 real public pull requests scanned and 20771 dependencies resolved against the live registries; the check flagged something in 9.3% of them. 46 corrections to our own detector, each pinned by a test. Measured, not estimated, and re-checked weekly.</description>
+    </item>
+    <item>
       <title>Five scoped packages, one account, version 99.0.1 — a dependency-confusion probe against a namespace it never named</title>
       <link>https://magsolutionsai.com/blog/c1-ease-dependency-confusion-99-0-1.html</link>
       <guid isPermaLink="true">https://magsolutionsai.com/blog/c1-ease-dependency-confusion-99-0-1.html</guid>
