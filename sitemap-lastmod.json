@@ -11,6 +11,10 @@
   "fecha": "2026-11-16",
   "huella": "2cc1ce5e7c51dad487c561a88f2325b6494e7023b8158355967afc3b864ae60a"
  },
+ "blog/c1-ease-dependency-confusion-99-0-1.html": {
+  "fecha": "2026-11-23",
+  "huella": "dda8e1fb14b7b46ba866f22e700886e0c83b26962ab3fa2094c033f538a07b6a"
+ },
  "blog/check-npm-install-scripts-before-you-run-them.html": {
   "fecha": "2026-11-16",
   "huella": "a3bb6fc04cad986eaed39c3ae3ac9ab0bf48fa218dcd12b2f836e450ebdf3412"
@@ -72,8 +76,8 @@
   "huella": "2c2d829bb866acc7fc4233894a91a6fcdd4f5efbc45c29249a7e093274a19bea"
  },
  "blog/index.html": {
-  "fecha": "2026-11-16",
-  "huella": "390ffa7e6fb799fd78db6a1db509bd56eab8b4d4075f759d24a77e036effba59"
+  "fecha": "2026-11-23",
+  "huella": "8dfdf7f232f1fe3353a972e2954351166f8ffdcfe5726b5d12ee98ac93219342"
  },
  "blog/item-validator-items-validator-malware.html": {
   "fecha": "2026-11-16",
