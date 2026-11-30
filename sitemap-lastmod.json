@@ -80,8 +80,8 @@
   "huella": "2c2d829bb866acc7fc4233894a91a6fcdd4f5efbc45c29249a7e093274a19bea"
  },
  "blog/index.html": {
-  "fecha": "2026-11-23",
-  "huella": "f0a731b56c4b02dd612fda5b84b3b05905be051f20ab0ba1efeb8116c3a546bf"
+  "fecha": "2026-11-30",
+  "huella": "64d41992b77b3374310076ac3a901525285a96cf8ffde709fa03fd18638d4591"
  },
  "blog/item-validator-items-validator-malware.html": {
   "fecha": "2026-11-16",
@@ -98,6 +98,10 @@
  "blog/pull-request-target-in-the-wild.html": {
   "fecha": "2026-11-16",
   "huella": "9b99bf901d6f6ef999944481902361229213890ac3fe066362edac6ffa6c2d42"
+ },
+ "blog/qwen-tts-pypi-loader-campaign.html": {
+  "fecha": "2026-11-30",
+  "huella": "e1cb7b5fbfa7733c0c400ee14ef6474865a7a8a0b4a89b154a4bdc3bd8a15b55"
  },
  "blog/starbucks-sdk-dependency-confusion.html": {
   "fecha": "2026-11-16",

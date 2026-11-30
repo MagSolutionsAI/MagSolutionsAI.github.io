@@ -6,13 +6,14 @@
     <atom:link href="https://magsolutionsai.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Analysis of AI-generated code supply chain risk: slopsquatting, hallucinated dependencies, and how to verify what your assistant just suggested.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:07:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:08:10 +0000</lastBuildDate>
     <item>
-      <title>Field report: 24828 real pull requests scanned, 9.3% flagged, 46 of our own mistakes fixed in public</title>
-      <link>https://magsolutionsai.com/blog/field-report-2026-11-23.html</link>
-      <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-      <description>24828 real public pull requests scanned and 20771 dependencies resolved against the live registries; the check flagged something in 9.3% of them. 46 corrections to our own detector, each pinned by a test. Measured, not estimated, and re-checked weekly.</description>
+      <title>Nine PyPI packages, one loader campaign, and a trending AI model name with no official package at all</title>
+      <link>https://magsolutionsai.com/blog/qwen-tts-pypi-loader-campaign.html</link>
+      <guid isPermaLink="true">https://magsolutionsai.com/blog/qwen-tts-pypi-loader-campaign.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <description>On 27 November 2026, GitHub reviewed nine PyPI packages as malware, all tied to one campaign. Four borrow the name of Qwen-TTS, a real Alibaba voice model distributed only through an HTTP API — so a search for a Python package by that name turns up nothing legitimate to compete with.</description>
+      <category>supply chain</category><category>PyPI</category><category>case study</category><category>malware</category>
     </item>
     <item>
       <title>Five scoped packages, one account, version 99.0.1 — a dependency-confusion probe against a namespace it never named</title>
@@ -21,6 +22,14 @@
       <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
       <description>Between 21:57 and 22:09 UTC on 21 November 2026, one npm account published six packages under the scope @c1-ease. GitHub reviewed five as malware the next day; all five share one beacon, one destination, and the same inflated version number.</description>
       <category>supply chain</category><category>npm</category><category>case study</category><category>dependency confusion</category>
+    </item>
+    <item>
+      <title>Field report: 24828 real pull requests scanned, 9.3% flagged, 46 of our own mistakes fixed in public</title>
+      <link>https://magsolutionsai.com/blog/field-report-2026-11-23.html</link>
+      <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-11-23.html</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+      <description>24828 real public pull requests scanned and 20771 dependencies resolved against the live registries; the check flagged something in 9.3% of them. 46 corrections to our own detector, each pinned by a test. Measured, not estimated, and re-checked weekly.</description>
+      <category>security</category><category>supply chain</category><category>measurement</category><category>open source</category>
     </item>
     <item>
       <title>Field report: 22344 real pull requests scanned, 7.7% flagged, 46 of our own mistakes fixed in public</title>
@@ -156,22 +165,6 @@
       <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-09-21.html</guid>
       <pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
       <description>1496 real public pull requests scanned, 1728 dependencies resolved against the live registries, 0 hallucinated packages confirmed. Corrected on 21 September 2026 — this article first said 7. Measured, not estimated, and re-checked weekly.</description>
-      <category>security</category><category>supply chain</category><category>measurement</category><category>open source</category>
-    </item>
-    <item>
-      <title>A package labelled itself &quot;SECURITY RESEARCH.&quot; GitHub flagged it as malware anyway.</title>
-      <link>https://magsolutionsai.com/blog/starbucks-sdk-dependency-confusion.html</link>
-      <guid isPermaLink="true">https://magsolutionsai.com/blog/starbucks-sdk-dependency-confusion.html</guid>
-      <pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
-      <description>On 20 September 2026 someone published starbucks-sdk to npm, described it in the registry as a dependency-confusion proof of concept, and shipped a preinstall script that phones home. The advisory that followed didn&#x27;t care about the label.</description>
-      <category>supply chain</category><category>npm</category><category>case study</category><category>dependency confusion</category>
-    </item>
-    <item>
-      <title>Withdrawn: the field report of 18 September 2026 was built from test data</title>
-      <link>https://magsolutionsai.com/blog/field-report-2026-09-18.html</link>
-      <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-09-18.html</guid>
-      <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
-      <description>This report was published with figures from our own test suite, not from a measurement. It is withdrawn; the real figures are published live.</description>
       <category>security</category><category>supply chain</category><category>measurement</category><category>open source</category>
     </item>
   </channel>
