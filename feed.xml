@@ -8,6 +8,13 @@
     <language>en</language>
     <lastBuildDate>Mon, 07 Dec 2026 07:10:27 +0000</lastBuildDate>
     <item>
+      <title>Field report: 30296 real pull requests scanned, 6.5% flagged, 46 of our own mistakes fixed in public</title>
+      <link>https://magsolutionsai.com/blog/field-report-2026-12-07.html</link>
+      <guid isPermaLink="true">https://magsolutionsai.com/blog/field-report-2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <description>30296 real public pull requests scanned and 25770 dependencies resolved against the live registries; the check flagged something in 6.5% of them. 46 corrections to our own detector, each pinned by a test. Measured, not estimated, and re-checked weekly.</description>
+    </item>
+    <item>
       <title>kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict</title>
       <link>https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html</link>
       <guid isPermaLink="true">https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html</guid>

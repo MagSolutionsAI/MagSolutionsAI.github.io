@@ -75,6 +75,10 @@
   "fecha": "2026-11-30",
   "huella": "6b105f0cfafd42d9ac5acfa1e107eba054c0ed02c28fac3c66bd21fb441aca53"
  },
+ "blog/field-report-2026-12-07.html": {
+  "fecha": "2026-12-07",
+  "huella": "dd75b7846c2f25b8d674a172a2f87ae5379f969c0194dcd0712cb0bcad3dc073"
+ },
  "blog/greenlake-dependency-confusion-campaign.html": {
   "fecha": "2026-11-16",
   "huella": "896b3c5228955dc2df377c6739f302b2550ece34f7064b6d59c760a7c8cf6322"
@@ -85,7 +89,7 @@
  },
  "blog/index.html": {
   "fecha": "2026-12-07",
-  "huella": "3d848cdaf7a17933715f75467dc56f191ff90ad78a31c730511ed3d9672940cd"
+  "huella": "f29b6678125ef5a91c72fa1bfbeae494631dd3f2d60fd7bb58b73bc04e5c3835"
  },
  "blog/item-validator-items-validator-malware.html": {
   "fecha": "2026-11-16",
