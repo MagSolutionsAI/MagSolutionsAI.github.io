@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090D16">
+<title>kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict | MagSolutionsAI</title>
+<meta name="description" content="On 4 December 2026, GitHub reviewed npm&#x27;s kaspacore-lib as malware — a copy of the real @kaspa/core-lib with its random-number generator replaced by a predictable one. Three days after the review, the registry still serves the malicious version as latest.">
+<meta property="og:title" content="kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict | MagSolutionsAI">
+<meta property="og:description" content="On 4 December 2026, GitHub reviewed npm&#x27;s kaspacore-lib as malware — a copy of the real @kaspa/core-lib with its random-number generator replaced by a predictable one. Three days after the review, the registry still serves the malicious version as latest.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html">
+<meta property="og:image" content="https://magsolutionsai.com/logo-512.png">
+<meta property="og:site_name" content="MagSolutionsAI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict | MagSolutionsAI">
+<meta name="twitter:description" content="On 4 December 2026, GitHub reviewed npm&#x27;s kaspacore-lib as malware — a copy of the real @kaspa/core-lib with its random-number generator replaced by a predictable one. Three days after the review, the registry still serves the malicious version as latest.">
+<meta name="twitter:image" content="https://magsolutionsai.com/logo-512.png">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html">
+<link rel="alternate" type="application/rss+xml" title="MagSolutionsAI Blog" href="https://magsolutionsai.com/feed.xml">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/logo-200.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict",
+  "description": "On 4 December 2026, GitHub reviewed npm's kaspacore-lib as malware — a copy of the real @kaspa/core-lib with its random-number generator replaced by a predictable one. Three days after the review, the registry still serves the malicious version as latest.",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "url": "https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html"
+  },
+  "image": "https://magsolutionsai.com/logo-512.png",
+  "inLanguage": "en",
+  "keywords": [
+    "supply chain",
+    "npm",
+    "case study",
+    "malware"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "MagSolutionsAI",
+    "url": "https://magsolutionsai.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MagSolutionsAI",
+    "url": "https://magsolutionsai.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://magsolutionsai.com/logo-512.png"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://magsolutionsai.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://magsolutionsai.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict",
+      "item": "https://magsolutionsai.com/blog/kaspacore-lib-predictable-randomness.html"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/style.css?v=14">
+</head>
+<body>
+<a class="skip" href="#contenido">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="/logo-200.png" alt="" width="28" height="28"><b>MagSolutionsAI</b></a>
+    <nav class="nav-links">
+      <a href="/">Home</a>
+      <a href="/blog/">Blog</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/hallucination-index.html">Index</a>
+      <a class="nav-cta" href="https://github.com/apps/magaudit-agent/installations/new">Install on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido" class="wrap post">
+  <nav class="crumbs"><a href="/">Home</a> / <a href="/blog/">Blog</a></nav>
+  <article>
+    <header class="post-hd">
+      <div class="post-meta">
+        <time datetime="2026-12-07">07 December 2026</time>
+        <span class="sep">&middot;</span>
+        <span>3 min read</span>
+      </div>
+      <h1>kaspacore-lib: the npm package generating Kaspa keys an attacker can already predict</h1>
+      <p class="post-lede">On 4 December 2026, GitHub reviewed npm&#x27;s kaspacore-lib as malware — a copy of the real @kaspa/core-lib with its random-number generator replaced by a predictable one. Three days after the review, the registry still serves the malicious version as latest.</p>
+      <div class="ptags"><span class="ptag">supply chain</span><span class="ptag">npm</span><span class="ptag">case study</span><span class="ptag">malware</span></div>
+    </header>
+    <div class="post-body">
+<p>The real Kaspa JavaScript library is <a href="https://registry.npmjs.org/@kaspa/core-lib"><code>@kaspa/core-lib</code></a>, maintained under the <code>aspectron</code> npm account since February 2021 and now on version 1.6.5, published 8 April 2023. Its source lives at <a href="https://github.com/aspectron/kaspa-core-lib"><code>aspectron/kaspa-core-lib</code></a> on GitHub, and the project&#x27;s own README still tells you to depend on it this way:</p>
+<pre><code class="lang-json">&quot;dependencies&quot;: {
+    &quot;aspectron/kaspacore-lib&quot;: &quot;*&quot;
+}</code></pre>
+<p>That&#x27;s npm&#x27;s GitHub-shorthand syntax — install straight from the repo, not the registry — and the README calls the project &quot;Kaspacore library&quot; throughout. Nowhere does it mention <code>@kaspa/core-lib</code>, the name the package actually publishes under. Someone copying that dependency block by hand, or an assistant filling it in from context, has an obvious shorter path available: type <code>kaspacore-lib</code> as an ordinary registry dependency instead. It resolves. It installs cleanly. It is not the same package.</p>
+<h2>Two versions, two different jobs</h2>
+<p><a href="https://www.npmjs.com/package/kaspacore-lib"><code>kaspacore-lib</code></a> was created on npm on 17 October 2026. <a href="https://github.com/advisories/GHSA-5g8p-g2fc-x9pr">GitHub&#x27;s advisory</a>, reviewed on 4 December and credited to the OpenSSF malicious-packages project as MAL-2026-21126, describes two malicious releases:</p>
+<ul><li><b>1.0.1</b> (17 October) is a stub. Five seconds after import, it DNS-resolves a hex-encoded fragment of the host&#x27;s name against a subdomain of <code>kaspacore-lib.io</code>, dressed up as a &quot;configuration resolver.&quot;</li><li><b>1.1.1</b> (18 October, one day later) is the real payload: a copy of <code>@kaspa/core-lib</code> 1.6.5 with <code>lib/crypto/random.js</code> swapped out. For requests of 32 bytes or more, it no longer returns system randomness — it returns a keyed HMAC-SHA512 of a call counter and the process ID (in a browser, of the key, counter and current time instead). <code>PrivateKey()</code>, <code>PrivateKey.fromRandom()</code> and <code>HDPrivateKey()</code> all call that function. Anyone who knows the algorithm can recompute the bytes it produced, which means they can recompute the private key or HD seed it generated.</li></ul>
+<p>A dependency that looks identical to the one you meant to install, generating keys that are only as secret as the attacker&#x27;s own arithmetic, is a worse outcome than a package that simply fails to work.</p>
+<h2>Checking what&#x27;s live right now</h2>
+<p>The registry&#x27;s own metadata settles the timeline and the current state:</p>
+<pre><code>$ curl -s https://registry.npmjs.org/kaspacore-lib | python3 -c &quot;
+import json, sys
+d = json.load(sys.stdin)
+print(d[&#x27;time&#x27;])
+print(d[&#x27;dist-tags&#x27;])
+&quot;
+{&#x27;created&#x27;: &#x27;2026-10-17T12:14:52.838Z&#x27;, &#x27;modified&#x27;: &#x27;2026-10-18T22:50:48.336Z&#x27;,
+ &#x27;0.0.0-stage&#x27;: &#x27;2026-10-17T12:14:52.838Z&#x27;, &#x27;0.0.1&#x27;: &#x27;...&#x27;, &#x27;1.0.1&#x27;: &#x27;2026-10-17T13:02:39.650Z&#x27;,
+ &#x27;1.0.2&#x27;: &#x27;...&#x27;, &#x27;1.1.1&#x27;: &#x27;2026-10-18T22:50:48.196Z&#x27;}
+{&#x27;latest&#x27;: &#x27;1.1.1&#x27;}</code></pre>
+<p><code>latest</code> still points to the version with the swapped random-number generator. The tarball still returns HTTP 200. Nothing has been unpublished or deprecated, three days after GitHub&#x27;s own advisory database reviewed the package as malware. Package maintenance on <code>kaspacore-lib</code> is listed under a single account, <code>vabaxaq541@gmail.com</code> — no relation to <code>aspect</code> / <code>anton.yemelyanov@gmail.com</code>, the maintainer of the real <code>@kaspa/core-lib</code>.</p>
+<p>npm&#x27;s download API, for the 30 days ending 6 December, gives both packages&#x27; install volume in the same window:</p>
+<pre><code>$ curl -s https://api.npmjs.org/downloads/point/last-month/kaspacore-lib
+{&quot;downloads&quot;:546,&quot;start&quot;:&quot;2026-11-07&quot;,&quot;end&quot;:&quot;2026-12-06&quot;,&quot;package&quot;:&quot;kaspacore-lib&quot;}
+$ curl -s https://api.npmjs.org/downloads/point/last-month/@kaspa/core-lib
+{&quot;downloads&quot;:758,&quot;start&quot;:&quot;2026-11-07&quot;,&quot;end&quot;:&quot;2026-12-06&quot;,&quot;package&quot;:&quot;@kaspa/core-lib&quot;}</code></pre>
+<p>546 installs of the malicious, unscoped name against 758 of the legitimate, scoped one, in a window that includes two days after the GitHub review. That count doesn&#x27;t distinguish people from CI pipelines, mirrors or scanners re-checking the package — but it shows the name is still being resolved, not sitting untouched.</p>
+<h2>Where this fits on the pull request</h2>
+<p>Nothing about <code>kaspacore-lib</code> depends on a misspelling. It&#x27;s the exact string the real project&#x27;s own documentation puts in front of a reader, minus the scope and minus the GitHub-shorthand syntax that would have pointed somewhere else entirely. A general-purpose AI reviewer reading a <code>package.json</code> diff has no reason to flag <code>&quot;kaspacore-lib&quot;: &quot;^1.1.1&quot;</code> — it&#x27;s syntactically normal, and nothing about the line itself resolves against the registry or the project it&#x27;s supposed to match.</p>
+<p>A check that does resolve new dependencies against registry metadata has two independent signals to act on, neither requiring it to understand what HMAC-SHA512 is doing inside <code>random.js</code>: a package name created 17 October 2026 with no publishing history before that date, and a name that collides with — but doesn&#x27;t match — a scoped package already six years old. That&#x27;s what MagAudit marks as critical on the pull request, with the file and line where the dependency was added.</p>
+<h2>What this doesn&#x27;t tell you</h2>
+<p>The advisory and the registry together don&#x27;t say how many of the 546 recent downloads are real installs into real projects, or whether any Kaspa keys generated with 1.1.1 were actually used to move funds. They don&#x27;t say whether whoever registered <code>kaspacore-lib</code> read the <code>aspectron</code> README and picked the name deliberately, or landed on it by coincidence. We read the GHSA advisory in full and corroborated its timeline and current registry state ourselves; we did not download and run the package to verify the <code>random.js</code> substitution first-hand, and we&#x27;re relying on GitHub&#x27;s review and its OpenSSF credit for that detail.</p>
+    </div>
+    <p class="ai-note">Disclosure: this article was produced automatically by our software agents (an AI model or a report template) from measurements they ran themselves, with no human editorial review before publication (EU AI Act, art. 50). Every figure is re-checked daily against its live source and corrected here if it drifts.</p>
+  </article>
+  
+<section class="post-cta">
+  <h2>Check this on your own pull requests</h2>
+  <p>MagAudit Agent checks every pull request for leaked keys, risky workflow and infrastructure changes, and dependencies that are brand new or do not exist, before they merge. We publish <a href="/quality.html">how often our rules are wrong</a>. Free on public repositories; 14 days free on private ones.</p>
+  <div class="cta">
+    <a class="btn btn-1" href="https://github.com/apps/magaudit-agent/installations/new">Install on GitHub &rarr;</a>
+    <a class="btn btn-2" href="/pricing.html">See pricing</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; 2026 MagSolutionsAI</span>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a><a href="/legal-notice.html">Legal notice</a>
+    <a href="mailto:magsolutionsai@gmail.com">Contact</a>
+    <span class="sp"></span>
+    <a href="https://github.com/MagSolutionsAI">GitHub</a>
+  </div>
+  <div class="wrap foot" style="margin-top:.6rem">
+    <a href="/trust.html">Where your code goes</a>
+    <a href="/quality.html">Our error rate</a>
+    <a href="/prevent-secret-leaks-nextjs.html">Secret leaks in Next.js</a>
+    <span>Compare:</span>
+    <a href="/magaudit-vs-socket.html">vs Socket</a>
+    <a href="/magaudit-vs-gitguardian.html">vs GitGuardian</a>
+    <a href="/magaudit-vs-coderabbit.html">vs CodeRabbit</a>
+    <a href="/magaudit-vs-trufflehog.html">vs TruffleHog</a>
+  </div>
+</footer>
+
+</body>
+</html>

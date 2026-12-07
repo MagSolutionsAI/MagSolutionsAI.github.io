@@ -84,12 +84,16 @@
   "huella": "2c2d829bb866acc7fc4233894a91a6fcdd4f5efbc45c29249a7e093274a19bea"
  },
  "blog/index.html": {
-  "fecha": "2026-11-30",
-  "huella": "65557d5fab4cd174d173ca3d6d55006dc5617c48ceeb75a8ad83211f397d8325"
+  "fecha": "2026-12-07",
+  "huella": "3d848cdaf7a17933715f75467dc56f191ff90ad78a31c730511ed3d9672940cd"
  },
  "blog/item-validator-items-validator-malware.html": {
   "fecha": "2026-11-16",
   "huella": "dbe09c5bc40bcf03558bb31221d4f47618e5240be7ab4eb959e54d47efc5ceec"
+ },
+ "blog/kaspacore-lib-predictable-randomness.html": {
+  "fecha": "2026-12-07",
+  "huella": "fb845b0292268834a109f032860b92c7b386b4938b33c4146971d4e8a8ba80d1"
  },
  "blog/openaii-typosquat-campaign.html": {
   "fecha": "2026-11-16",
